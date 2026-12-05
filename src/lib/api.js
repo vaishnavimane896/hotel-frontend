@@ -9,7 +9,7 @@ import axios from "axios";
 
 // Same-origin `/api` by default (Vite proxy in dev, Nginx in Docker). Set VITE_API_URL only when
 // the API lives on another origin, e.g. https://api.example.com/api
-const BASE_URL = (import.meta.env.VITE_API_URL || "/api").replace(/\/$/, "");
+const BASE_URL = (import.meta.env.VITE_API_URL || "https://hotel-backend-1-ckly.onrender.com/api").replace(/\/$/, "");
 const RESTAURANT_ID = import.meta.env.VITE_RESTAURANT_ID || "";
 
 export const api = axios.create({
