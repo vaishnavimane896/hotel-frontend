@@ -9,7 +9,7 @@ import { USER_PATHS } from "@/routes/paths";
 /** Orange promo tile for the rewards programme. "Learn More" (or the points stat) opens the dialog below. */
 export default function RewardsCard({ onLearnMore }) {
   return (
-    <section className="relative h-full overflow-hidden rounded-3xl border border-primary-200/70 bg-gradient-to-br from-primary-100 via-primary-50 to-[#fff3e4] p-5">
+    <section className="relative h-full min-h-[15rem] overflow-hidden rounded-3xl border border-primary-200/70 bg-gradient-to-br from-primary-100 via-primary-50 to-[#fff3e4] p-5">
       <h2 className="max-w-[12rem] text-[15px] font-extrabold leading-snug tracking-tight text-foreground">Dine &amp; Earn Reward Points</h2>
       <p className="mt-2 max-w-[11.5rem] text-xs leading-relaxed text-slate-600">Get points on every order and unlock exciting rewards!</p>
       <Button onClick={onLearnMore} className="mt-5 h-9 rounded-lg px-4 text-xs font-bold shadow-md shadow-primary-500/25">Learn More</Button>
@@ -18,11 +18,11 @@ export default function RewardsCard({ onLearnMore }) {
         initial={{ scale: 0.7, opacity: 0, rotate: -8 }}
         animate={{ scale: 1, opacity: 1, rotate: 0, y: [0, -7, 0] }}
         transition={{ default: { type: "spring", stiffness: 160, damping: 14, delay: 0.5 }, y: { duration: 3, repeat: Infinity, ease: "easeInOut", delay: 1.2 } }}
-        className="absolute -bottom-3 -right-2 grid size-28 place-items-center rounded-3xl bg-gradient-to-br from-primary-400 to-primary-600 text-white shadow-xl shadow-primary-600/30"
+        className="absolute bottom-4 right-4 grid size-24 place-items-center rounded-3xl bg-gradient-to-br from-primary-400 to-primary-600 text-white shadow-lg shadow-primary-600/25"
         aria-hidden
       >
-        <Gift className="size-14" strokeWidth={1.6} />
-        <motion.span className="absolute -left-2 top-2" animate={{ opacity: [0.4, 1, 0.4], scale: [0.85, 1.2, 0.85] }} transition={{ duration: 2, repeat: Infinity }}><Sparkles className="size-5 text-amber-400" /></motion.span>
+        <Gift className="size-11" strokeWidth={1.6} />
+        <motion.span className="absolute -left-2 -top-2" animate={{ opacity: [0.4, 1, 0.4], scale: [0.85, 1.2, 0.85] }} transition={{ duration: 2, repeat: Infinity }}><Sparkles className="size-5 text-amber-400" /></motion.span>
       </motion.div>
     </section>
   );
